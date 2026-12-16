@@ -1,3 +1,5 @@
+![WTIde screenshot](screenshot.png)
+
 # Installation
 
 ```bash
